@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link
+         href="https://fonts.googleapis.com/css?family=Lato:400,700,900"
+         rel="stylesheet"
+      />
+      <link rel="stylesheet" href="/css/style.css" />
+      <title>task</title>
+   </head>
+   <body>
+      <div class="wrapper">
+         <header class="header__container __container">
+            <div class="header__body">
+               <h6 class="header__suptitle">Enjoy your studying!</h6>
+               <h1 class="header__title">Our online courses</h1>
+            </div>
+            <main class="main">
+               <div class="main__container __container">
+                  <nav class="main__nav">
+                     <div class="nav__bar">
+                        <ul class="nav__bar-items">
+                           <li class="nav__bar-item active" data-filter="All">
+                              All <sup class="category-count"></sup>
+                           </li>
+                           <li class="nav__bar-item" data-filter="Marketing">
+                              Marketing <sup class="category-count"></sup>
+                           </li>
+                           <li class="nav__bar-item" data-filter="Management">
+                              Management <sup class="category-count"></sup>
+                           </li>
+                           <li
+                              class="nav__bar-item"
+                              data-filter="HR & Recruting"
+                           >
+                              HR & Recruting <sup class="category-count"></sup>
+                           </li>
+                           <li class="nav__bar-item" data-filter="Design">
+                              Design <sup class="category-count"></sup>
+                           </li>
+                           <li class="nav__bar-item" data-filter="Development">
+                              Development <sup class="category-count"></sup>
+                           </li>
+                        </ul>
+                     </div>
+                     <div class="nav__search">
+                        <input
+                           class="search__input"
+                           type="search"
+                           placeholder="Search course..."
+                           aria-label="Search courses"
+                           name="search"
+                        />
+                        <span class="search-icon"
+                           ><img src="/assets/icons/search.svg" alt="search"
+                        /></span>
+                     </div>
+                  </nav>
+                  <div class="main__body"></div>
+                  <div class="main__block-button">
+                     <button class="button">
+                        <img
+                           src="/assets/icons/Load-more.svg"
+                           alt="Load more"
+                        />Load more
+                     </button>
+                  </div>
+               </div>
+            </main>
+         </header>
+      </div>
+      <script type="module" src="script.js"></script>
+   </body>
+</html>
